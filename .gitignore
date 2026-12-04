@@ -1,0 +1,12 @@
+node_modules/
+__pycache__/
+.venv/
+test-results/
+playwright-report/
+.DS_Store
+.env
+.env.*
+*.pem
+*.key
+*.p12
+private-config/

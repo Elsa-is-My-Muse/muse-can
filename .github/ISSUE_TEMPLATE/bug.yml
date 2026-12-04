@@ -1,0 +1,33 @@
+name: Bug report / 问题反馈
+description: Report a reproducible problem / 提交可复现的问题
+title: "[Bug] "
+body:
+  - type: dropdown
+    id: mode
+    attributes:
+      label: Mode / 模式
+      options:
+        - Browser demo / 浏览器演示
+        - Local simulator / 本地模拟
+        - Live bridge / 实车桥
+        - CAN explorer / CAN 分析
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps, expected and actual result / 步骤、预期与实际结果
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment / 环境
+      description: Browser/OS, MuseCAN revision; for vehicle reports add model/year, firmware, API region and proxy version. Remove VINs and credentials. / 填写浏览器/系统、提交版本；实车补充车型年份、固件、地区、代理版本，移除 VIN 与凭据。
+    validations:
+      required: true
+  - type: textarea
+    id: sample
+    attributes:
+      label: Minimal synthetic sample or sanitized error / 最小合成样本或脱敏错误
+      description: Do not upload tokens, keys, locations or private recordings. / 不上传令牌、密钥、位置和私人录制。

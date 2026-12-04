@@ -1,0 +1,3 @@
+{"time":0,"signals":{"BatteryPercent":72,"CabinTemperature":23.5},"units":{"BatteryPercent":"%","CabinTemperature":"degC"}}
+{"time":1,"signals":{"BatteryPercent":72,"CabinTemperature":23.2},"units":{"BatteryPercent":"%","CabinTemperature":"degC"}}
+{"time":2,"signals":{"BatteryPercent":72,"CabinTemperature":22.9},"units":{"BatteryPercent":"%","CabinTemperature":"degC"}}

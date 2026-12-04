@@ -1,0 +1,12 @@
+VERSION "MuseCAN synthetic sensor"
+NS_ :
+BS_:
+BU_: DeskSensor Viewer
+BO_ 1441 RoomSample: 4 DeskSensor
+ SG_ Temperature : 0|16@1- (0.1,0) [-40|85] "degC" Viewer
+ SG_ Humidity : 16|8@1+ (0.5,0) [0|100] "%" Viewer
+ SG_ SampleNumber : 24|8@1+ (1,0) [0|255] "" Viewer
+BO_ 1442 DeviceStatus: 2 DeskSensor
+ SG_ Active : 0|1@1+ (1,0) [0|1] "" Viewer
+ SG_ SupplyVoltage : 8|8@1+ (0.1,0) [0|25.5] "V" Viewer
+VAL_ 1442 Active 0 "Idle" 1 "Active" ;
